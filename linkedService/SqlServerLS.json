@@ -1,0 +1,17 @@
+{
+	"name": "SqlServerLS",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": "sanjuserver.database.windows.net",
+			"database": "sanjudb",
+			"encrypt": "optional",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "user",
+			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQDFERkU2REQ2LTYyMzUtNDk0Qy1CMzc3LTQ4RkM3OTRFMzE2QV8xNjdjZjVkNS01MGQzLTQ0NTItYjdmOC0wZDQ0ODBjM2VmNGQiDQp9"
+		}
+	}
+}

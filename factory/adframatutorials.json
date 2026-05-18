@@ -1,0 +1,15 @@
+{
+	"name": "adframatutorials",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Enabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "4d588c7d-69fc-4723-835d-eb06d8043546",
+		"tenantId": "e8389108-8f9c-40bf-947d-048e66394007"
+	}
+}
